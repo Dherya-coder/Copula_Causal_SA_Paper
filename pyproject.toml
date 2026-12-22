@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "copula-poc"
+version = "1.0.0"
+description = "Gaussian-copula sensitivity analysis of probabilities of causation (PNS, PN, PS) for continuous outcomes"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Dherya Malhotra" },
+  { name = "Yuta Kawakami" },
+  { name = "Jin Tian" },
+]
+dependencies = [
+  "numpy>=1.23",
+  "scipy>=1.9",
+  "pandas>=1.5",
+  "scikit-learn>=1.1",
+  "matplotlib>=3.6",
+  "tabulate>=0.9",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Repository = "https://github.com/Dherya-coder/Copula_Causal_SA_Paper"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

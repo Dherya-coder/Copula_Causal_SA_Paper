@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Sensitivity Analysis of Probabilities of Causation Using Gaussian Copulas"
+type: software
+authors:
+  - family-names: Malhotra
+    given-names: Dherya
+    affiliation: "Mohamed bin Zayed University of Artificial Intelligence; Indian Institute of Technology Kharagpur"
+  - family-names: Kawakami
+    given-names: Yuta
+    affiliation: "Mohamed bin Zayed University of Artificial Intelligence"
+  - family-names: Tian
+    given-names: Jin
+    affiliation: "Mohamed bin Zayed University of Artificial Intelligence"
+repository-code: "https://github.com/Dherya-coder/Copula_Causal_SA_Paper"
+version: 1.0.0
+keywords:
+  - probabilities of causation
+  - sensitivity analysis
+  - Gaussian copula
+  - causal inference
+preferred-citation:
+  type: article
+  title: "Sensitivity Analysis of Probabilities of Causation Using Gaussian Copulas"
+  authors:
+    - family-names: Malhotra
+      given-names: Dherya
+    - family-names: Kawakami
+      given-names: Yuta
+    - family-names: Tian
+      given-names: Jin
+  year: 2026
+  status: submitted

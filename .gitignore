@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+
+# Jupyter / OS
+.ipynb_checkpoints/
+.DS_Store
+
+# Manuscript drafts and source PDFs (OPEC reports are cited, not redistributed)
+*.pdf
+!results/figures/*.pdf
+
+# Generated from data/raw by `make data`
+data/processed/
