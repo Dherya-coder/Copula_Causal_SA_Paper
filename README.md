@@ -1,5 +1,7 @@
 # Sensitivity Analysis of Probabilities of Causation Using Gaussian Copulas
 
+[![tests](https://github.com/Dherya-coder/Copula_Causal_SA_Paper/actions/workflows/tests.yml/badge.svg)](https://github.com/Dherya-coder/Copula_Causal_SA_Paper/actions/workflows/tests.yml)
+
 Code and data for
 
 > **Dherya Malhotra, Yuta Kawakami, Jin Tian.** *Sensitivity Analysis of Probabilities of
